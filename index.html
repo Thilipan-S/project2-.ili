@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILAIYARASU | Premium Fashion</title>
+    <meta name="description" content="ILAIYARASU - The ultimate destination for premium men's, women's, and kids' fashion. Luxury modern and traditional wear.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">ILAIYARASU</a>
+            </div>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#collections" class="nav-link">Shop</a></li>
+                    <li><a href="men.html" class="nav-link">Men</a></li>
+                    <li><a href="women.html" class="nav-link">Women</a></li>
+                    <li><a href="kids.html" class="nav-link">Kids</a></li>
+                    <li><a href="#offers" class="nav-link offers-link">Offers</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="User Account"><i class="far fa-user"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <img src="assets/hero_banner.png" alt="ILAIYARASU Premium Fashion" class="hero-bg" id="hero-img">
+        <div class="container hero-content">
+            <span class="hero-subtitle fade-up">New Collection 2026</span>
+            <h1 class="hero-title fade-up delay-1">Elegance<br>Redefined.</h1>
+            <p class="hero-text fade-up delay-2">Discover the ultimate luxury in modern and traditional fashion.</p>
+            <div class="hero-actions fade-up delay-3">
+                <a href="#collections" class="btn btn-primary">Shop Collection</a>
+                <a href="#new-arrivals" class="btn btn-outline">View Lookbook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Collections -->
+    <section class="section collections" id="collections">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Trending Collections</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="collection-grid">
+                <!-- Women -->
+                <div class="collection-card fade-up">
+                    <div class="collection-img-wrap">
+                        <img src="assets/women_collection.png" alt="Women Fashion" id="img-women">
+                        <div class="collection-overlay"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Women's Edit</h3>
+                        <a href="women.html" class="collection-link">Discover <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Men -->
+                <div class="collection-card fade-up delay-1">
+                    <div class="collection-img-wrap">
+                        <img src="assets/men_collection.jpg" alt="Men Fashion" id="img-men">
+                        <div class="collection-overlay"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Men's Tailoring</h3>
+                        <a href="men.html" class="collection-link">Discover <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Kids -->
+                <div class="collection-card fade-up delay-2">
+                    <div class="collection-img-wrap">
+                        <img src="assets/kids_collection.png" alt="Kids Fashion" id="img-kids">
+                        <div class="collection-overlay"></div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Kids' Boutique</h3>
+                        <a href="kids.html" class="collection-link">Discover <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals / Best Sellers -->
+    <section class="section products" id="new-arrivals">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">New Arrivals</h2>
+                <div class="title-underline"></div>
+                <div class="product-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="men">Men</button>
+                    <button class="filter-btn" data-filter="women">Women</button>
+                    <button class="filter-btn" data-filter="traditional">Traditional</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card fade-up">
+                    <div class="product-badge new">New</div>
+                    <div class="product-img-wrap">
+                        <img src="assets/men_blazer.jpg" alt="Black Velvet Blazer" id="img-p1">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-category">Men's Wear</span>
+                        <h4 class="product-name">Midnight Velvet Blazer</h4>
+                        <div class="product-price">₹12,499</div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card fade-up delay-1">
+                    <div class="product-img-wrap">
+                        <img src="assets/gold_sequin_gown.png" alt="Gold Sequin Dress" id="img-p2">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-category">Women's Wear</span>
+                        <h4 class="product-name">Aura Gold Sequin Gown</h4>
+                        <div class="product-price">₹18,999</div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-up delay-2">
+                    <div class="product-badge offer">-20%</div>
+                    <div class="product-img-wrap">
+                        <img src="assets/silk_saree.png" alt="Traditional Silk Saree" id="img-p3">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-category">Traditional</span>
+                        <h4 class="product-name">Kanchipuram Heritage Silk</h4>
+                        <div class="product-price"><span class="old-price">₹25,000</span> ₹20,000</div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-up delay-3">
+                    <div class="product-img-wrap">
+                        <img src="assets/royal_tuxedo.jpg" alt="Kids Party Suit" id="img-p4">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-category">Kids</span>
+                        <h4 class="product-name">Junior Royal Tuxedo</h4>
+                        <div class="product-price">₹5,999</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all-wrap fade-up">
+                <a href="#" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Festive Offers Banner -->
+    <section class="offers-banner" id="offers">
+        <div class="offers-bg"></div>
+        <div class="container offers-content fade-up">
+            <h2 class="offers-title">The Grand Festive Sale</h2>
+            <p class="offers-desc">Up to 50% off on Premium Collections. Limited time only.</p>
+            
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <span class="time-val" id="days">00</span>
+                    <span class="time-label">Days</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="hours">00</span>
+                    <span class="time-label">Hours</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="minutes">00</span>
+                    <span class="time-label">Mins</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-val" id="seconds">00</span>
+                    <span class="time-label">Secs</span>
+                </div>
+            </div>
+            
+            <div class="offers-actions">
+                <a href="#collections" class="btn btn-primary">Shop Sale</a>
+                <a href="https://wa.me/919489867377" target="_blank" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Benefits -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item fade-up">
+                    <i class="fas fa-shipping-fast feature-icon"></i>
+                    <h4>Free Premium Shipping</h4>
+                    <p>On all orders above ₹5,000</p>
+                </div>
+                <div class="feature-item fade-up delay-1">
+                    <i class="fas fa-undo-alt feature-icon"></i>
+                    <h4>Easy Returns</h4>
+                    <p>30-day hassle-free return policy</p>
+                </div>
+                <div class="feature-item fade-up delay-2">
+                    <i class="fas fa-lock feature-icon"></i>
+                    <h4>Secure Checkout</h4>
+                    <p>100% secure payment gateway</p>
+                </div>
+                <div class="feature-item fade-up delay-3">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h4>24/7 Concierge</h4>
+                    <p>Personalized shopping assistance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <h2 class="footer-logo">ILAIYARASU</h2>
+                    <p class="footer-text">Redefining luxury fashion. Experience the finest selection of modern and traditional apparel curated for elegance.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="men.html">Men's Collection</a></li>
+                        <li><a href="women.html">Women's Collection</a></li>
+                        <li><a href="kids.html">Kids Wear</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fashion Avenue, Premium Mall, Chennai, Tamil Nadu</li>
+                        <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> concierge@ilaiyarasu.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ILAIYARASU Premium Fashion. All Rights Reserved.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
